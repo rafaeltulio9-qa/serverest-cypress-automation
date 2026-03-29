@@ -1,0 +1,16 @@
+{
+  "login": {
+    "success": "Login realizado com sucesso",
+    "tokenType": "Bearer"
+  },
+  "usuario": {
+    "created": "Cadastro realizado com sucesso"
+  },
+  "produto": {
+    "created": "Cadastro realizado com sucesso"
+  },
+  "carrinho": {
+    "created": "Cadastro realizado com sucesso",
+    "cancel": "Registro excluído com sucesso. Estoque dos produtos reabastecido"
+  }
+}

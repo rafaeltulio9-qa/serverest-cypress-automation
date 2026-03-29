@@ -1,0 +1,31 @@
+{
+  "name": "serverest-cypress-automation",
+  "version": "1.0.0",
+  "description": "Automacao de testes E2E e API utilizando Cypress para a aplicacao ServeRest",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "npm run cy:run",
+    "test:api": "cypress run --spec 'cypress/e2e/api/**/*.cy.js'",
+    "test:front": "cypress run --spec 'cypress/e2e/frontend/**/*.cy.js'",
+    "test:qa": "cross-env ENV=qa cypress run",
+    "test:hml": "cross-env ENV=hml cypress run"
+  },
+  "keywords": [
+    "cypress",
+    "automation",
+    "e2e",
+    "api",
+    "testing"
+  ],
+  "author": "Rafael Tulio",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@bahmutov/cy-grep": "^3.0.4",
+    "@faker-js/faker": "^10.4.0",
+    "cross-env": "^7.0.3",
+    "cypress": "^15.13.0"
+  }
+}

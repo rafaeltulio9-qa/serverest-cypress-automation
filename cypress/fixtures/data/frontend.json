@@ -1,0 +1,18 @@
+{
+  "menusNaoAdminVisiveis": [
+    "Home",
+    "Lista de Compras",
+    "Carrinho"
+  ],
+  "menusNaoAdminOcultos": [
+    "Cadastrar Usuários",
+    "Listar Usuários",
+    "Cadastrar Produtos",
+    "Listar Produtos"
+  ],
+  "rotas": {
+    "login": "/login",
+    "homeAdmin": "/admin/home",
+    "carrinho": "/carrinhos"
+  }
+}

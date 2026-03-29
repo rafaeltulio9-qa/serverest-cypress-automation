@@ -1,0 +1,48 @@
+# Dependências
+node_modules/
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ambiente
+.env
+.env.*
+!.env.example
+
+# Build / dist
+dist/
+build/
+
+# Coverage
+coverage/
+
+# IDEs / Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+tmp/
+temp/
+
+# Relatórios (caso use futuramente)
+reports/
+mochawesome-report/
+
+# Cypress cache local (opcional)
+.cypress/
+
+# Config local (caso crie depois)
+cypress.env.json
